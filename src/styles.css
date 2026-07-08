@@ -1,0 +1,60 @@
+body {
+    margin: 0;
+    background-color: #CCCCFF;
+}
+
+header {
+    background-color: #CCCCFF;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+button:hover {
+    cursor: pointer;
+    background-color: purple;
+    border-radius: 32px;
+}
+
+button {
+    height: 100px;
+    width: 200px;
+    border: none;
+    background: none;
+    color: white;
+    text-shadow: 2px 2px 2px #000000;  
+}
+
+#hero{
+    background: url('./restaurant.jpg');
+    height: 500px;
+    width: 100%;
+    display: grid;
+    grid-template-rows: auto auto;
+    background-color: purple;
+    background-size: 100%;
+    background-blend-mode: screen;
+    color: white;
+    place-items: center;
+}
+
+h1, h2 {
+    text-shadow: 2px 2px 2px #000000;  
+    margin: 0;
+}
+
+#open {
+    height: 500px;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #FAF9F6;
+    font-weight: 600;
+    font-size: 32px;
+    -webkit-text-stroke: 0.5px black;
+}
+
+p {
+    margin: 0;
+}
