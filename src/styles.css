@@ -32,7 +32,7 @@ button {
     width: 100%;
     display: grid;
     grid-template-rows: auto auto;
-    background-color: purple;
+    background-color: #5e2a84;
     background-size: 100%;
     background-blend-mode: screen;
     color: white;
